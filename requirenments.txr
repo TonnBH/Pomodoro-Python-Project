@@ -1,0 +1,4 @@
+import time
+import threading
+import tkinter as tk
+tkinter import ttk, PhotoImage

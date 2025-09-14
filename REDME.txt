@@ -1,0 +1,4 @@
+Este projeto é um simpes estuco de pytho com a dinalidade de criar um sistema de Pomodoro para usar durante mesu projetos.
+
+This project is a simple python study with the purpose of creating a Pomodoro system to use during my projects.
+
